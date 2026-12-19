@@ -1,0 +1,2 @@
+-- Tablas del microservicio de pedidos.
+-- Ejecutar conectado como BOVEDA_PEDIDOS.
