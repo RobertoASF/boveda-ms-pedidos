@@ -21,6 +21,10 @@ seguridad:
   rutas-publicas:
   rutas-publicas-get:
 
+servicio:
+  catalogo-url: ${CATALOGO_URL:http://localhost:8082}
+  clave-interna: ${CLAVE_INTERNA:clave-interna-local-boveda}
+
 management:
   endpoints:
     web:
