@@ -10,3 +10,7 @@ spring:
 seguridad:
   jwt:
     secreto: clave-de-pruebas-boveda-mitica-con-32-bytes
+
+servicio:
+  catalogo-url: http://localhost:59999
+  clave-interna: clave-interna-pruebas
