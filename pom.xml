@@ -22,6 +22,7 @@
         <springdoc.version>3.3.0</springdoc.version>
         <ojdbc.version>23.26.4.0.0</ojdbc.version>
         <jacoco.version>0.8.16</jacoco.version>
+        <sonar-maven-plugin.version>5.9.0.7382</sonar-maven-plugin.version>
         <sonar.projectKey>boveda-ms-pedidos</sonar.projectKey>
         <sonar.projectName>boveda-ms-pedidos</sonar.projectName>
         <sonar.host.url>http://localhost:9000</sonar.host.url>
@@ -99,6 +100,15 @@
 
     <build>
         <finalName>app</finalName>
+        <pluginManagement>
+            <plugins>
+                <plugin>
+                    <groupId>org.sonarsource.scanner.maven</groupId>
+                    <artifactId>sonar-maven-plugin</artifactId>
+                    <version>${sonar-maven-plugin.version}</version>
+                </plugin>
+            </plugins>
+        </pluginManagement>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
